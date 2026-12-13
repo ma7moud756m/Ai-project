@@ -1,0 +1,51 @@
+Maze,Size,Algorithm,Path Length,Path Cost,Expanded Nodes,Explored Cells,Execution Time (ms),Success
+Maze 01 (10x12 Low Walls),10x12,BFS,20,28.00,97,97,0.3060,True
+Maze 01 (10x12 Low Walls),10x12,DFS,66,84.00,94,94,0.2881,True
+Maze 01 (10x12 Low Walls),10x12,UCS,20,26.00,97,97,0.4219,True
+Maze 01 (10x12 Low Walls),10x12,Greedy,22,30.00,23,23,0.0933,True
+Maze 01 (10x12 Low Walls),10x12,A*,22,26.00,79,79,0.4411,True
+Maze 02 (12x15 Weighted),12x15,BFS,25,43.00,147,147,0.4238,True
+Maze 02 (12x15 Weighted),12x15,DFS,81,147.00,113,113,0.3832,True
+Maze 02 (12x15 Weighted),12x15,UCS,25,31.00,147,147,0.7550,True
+Maze 02 (12x15 Weighted),12x15,Greedy,27,49.00,29,29,0.1371,True
+Maze 02 (12x15 Weighted),12x15,A*,27,31.00,103,103,0.8524,True
+Maze 03 (15x18 Corridor),15x18,BFS,71,89.00,81,81,0.2695,True
+Maze 03 (15x18 Corridor),15x18,DFS,71,89.00,144,144,0.4813,True
+Maze 03 (15x18 Corridor),15x18,UCS,71,89.00,81,81,0.3793,True
+Maze 03 (15x18 Corridor),15x18,Greedy,71,89.00,76,76,0.2906,True
+Maze 03 (15x18 Corridor),15x18,A*,71,89.00,76,76,0.3904,True
+Maze 04 (15x20 Dense Walls),15x20,BFS,33,37.00,162,162,0.5549,True
+Maze 04 (15x20 Dense Walls),15x20,DFS,61,73.00,131,131,0.4829,True
+Maze 04 (15x20 Dense Walls),15x20,UCS,33,33.00,161,161,0.8032,True
+Maze 04 (15x20 Dense Walls),15x20,Greedy,33,37.00,35,35,0.1667,True
+Maze 04 (15x20 Dense Walls),15x20,A*,33,33.00,35,35,0.2420,True
+Maze 05 (18x22 Heavy Water),18x22,BFS,38,66.00,314,314,1.2915,True
+Maze 05 (18x22 Heavy Water),18x22,DFS,140,284.00,274,274,1.0386,True
+Maze 05 (18x22 Heavy Water),18x22,UCS,38,42.00,304,304,1.6633,True
+Maze 05 (18x22 Heavy Water),18x22,Greedy,46,96.00,50,50,0.2457,True
+Maze 05 (18x22 Heavy Water),18x22,A*,38,42.00,107,107,0.7527,True
+Maze 06 (20x25 Balanced),20x25,BFS,45,51.00,355,355,1.2108,True
+Maze 06 (20x25 Balanced),20x25,DFS,117,167.00,345,345,1.2357,True
+Maze 06 (20x25 Balanced),20x25,UCS,45,47.00,337,337,1.6772,True
+Maze 06 (20x25 Balanced),20x25,Greedy,57,71.00,66,66,0.2870,True
+Maze 06 (20x25 Balanced),20x25,A*,45,47.00,133,133,0.8005,True
+Maze 07 (21x25 Carved+Mud),21x25,BFS,140,220.00,189,189,0.5460,True
+Maze 07 (21x25 Carved+Mud),21x25,DFS,140,220.00,279,279,0.8208,True
+Maze 07 (21x25 Carved+Mud),21x25,UCS,140,220.00,187,187,0.6965,True
+Maze 07 (21x25 Carved+Mud),21x25,Greedy,140,220.00,161,161,0.5114,True
+Maze 07 (21x25 Carved+Mud),21x25,A*,140,220.00,183,183,0.7060,True
+Maze 08 (24x28 Large Sparse),24x28,BFS,50,74.00,546,546,1.3825,True
+Maze 08 (24x28 Large Sparse),24x28,DFS,278,430.00,458,458,1.1491,True
+Maze 08 (24x28 Large Sparse),24x28,UCS,50,54.00,542,542,1.7669,True
+Maze 08 (24x28 Large Sparse),24x28,Greedy,64,106.00,73,73,0.1726,True
+Maze 08 (24x28 Large Sparse),24x28,A*,50,54.00,139,139,0.5125,True
+Maze 09 (25x30 Large Dense),25x30,BFS,53,63.00,501,501,0.8383,True
+Maze 09 (25x30 Large Dense),25x30,DFS,133,205.00,489,489,0.8764,True
+Maze 09 (25x30 Large Dense),25x30,UCS,53,63.00,485,485,1.3431,True
+Maze 09 (25x30 Large Dense),25x30,Greedy,53,63.00,58,58,0.1383,True
+Maze 09 (25x30 Large Dense),25x30,A*,53,63.00,113,113,0.3667,True
+Maze 10 (30x35 Extra Large),30x35,BFS,63,103.00,758,758,1.2470,True
+Maze 10 (30x35 Extra Large),30x35,DFS,273,427.00,713,713,1.3130,True
+Maze 10 (30x35 Extra Large),30x35,UCS,67,69.00,758,758,2.0583,True
+Maze 10 (30x35 Extra Large),30x35,Greedy,73,99.00,76,76,0.1816,True
+Maze 10 (30x35 Extra Large),30x35,A*,67,69.00,310,310,1.0005,True

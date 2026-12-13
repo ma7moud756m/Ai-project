@@ -1,0 +1,6 @@
+Algorithm,Heuristic,Path Length,Path Cost,Expanded Nodes,Explored Cells,Execution Time (ms),Success
+BFS,None,43,65.00,314,314,0.6068,True
+DFS,None,103,161.00,284,284,0.5310,True
+UCS,None,43,55.00,311,311,0.8562,True
+Greedy,Manhattan,45,69.00,53,53,0.1315,True
+A*,Manhattan (Admissible),43,55.00,172,172,0.5605,True
